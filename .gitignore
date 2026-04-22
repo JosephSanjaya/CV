@@ -21,3 +21,14 @@
 ## Mac OS X metadata files:
 *.DS_Store
 
+/.idea/.gitignore
+/.idea/Awesome-CV.iml
+/my-cv.pdf
+/Profile.pdf
+/.idea/vcs.xml
+/.idea/workspace.xml
+/.idea/misc.xml
+/.idea/modules.xml
+/MY-CV-README.md
+/.idea/caches/deviceStreaming.xml
+/.idea/studiobot.xml
